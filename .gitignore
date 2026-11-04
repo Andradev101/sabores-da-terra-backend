@@ -1,5 +1,6 @@
 api_client/
 venv/
+.venv/
 __pycache__/
 *.pyc
 out/
